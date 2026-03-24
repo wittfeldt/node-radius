@@ -51,7 +51,7 @@ VALUE	3GPP-PDP-Type		IPv4		0
 VALUE	3GPP-PDP-Type		PPP		    1
 VALUE	3GPP-PDP-Type		IPv6		2
 VALUE	3GPP-PDP-Type		IPv4v6		3
-# 0-10 specified in 3GPP TS 29.274
+# 0-9 specified in 3GPP TS 29.274 Release 15
 VALUE	3GPP-RAT-Type		Reserved	0
 VALUE	3GPP-RAT-Type		UTRAN		1
 VALUE	3GPP-RAT-Type		GERAN		2
@@ -62,8 +62,7 @@ VALUE	3GPP-RAT-Type		EUTRAN		6
 VALUE	3GPP-RAT-Type		Virtual		7
 VALUE   3GPP-RAT-Type       EUTRAN-NB-IoT   8
 VALUE   3GPP-RAT-Type       LTE-M       9
-VALUE   3GPP-RAT-Type       NR          10
-# 10+ Specified in 3GPP TS 29.061
+# 10+ Specified in 3GPP TS 29.061 Release 15
 VALUE	3GPP-RAT-Type		NR			51
 VALUE	3GPP-RAT-Type		NR-Unlicensed		52
 VALUE	3GPP-RAT-Type		Trusted-WLAN		53
